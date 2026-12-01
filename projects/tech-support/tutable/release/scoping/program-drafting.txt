@@ -1,5 +1,6 @@
 Budget: $3.7k
-Approved: yes
+Approved: yes (wait)
+Reviewed: no 
 
 As an admin, I want to:
   draft a program with relaxed validation,

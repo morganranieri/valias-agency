@@ -59,6 +59,7 @@ Releases (
 Ideas for future (
   Homepage (notes in client-development/work-orders/ci-homepage)
   Feedback from the Tutor to the Parent 
+  Put the officer program index filter on the admin program index page
 )
 
 Free-range feature plans (

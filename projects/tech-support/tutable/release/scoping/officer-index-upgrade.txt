@@ -1,9 +1,0 @@
-Budget: $2.1k
-Approved: yes
-
-As a school officer, I want the program index to be tidier.
-  Filtering by: Campus, Year, Term
-  Show day of the week, start time, end time
-  Consistently lay out data, borders between 
-
-As a school officer, I want the group names to be alphabetised in program/show, with standard at the top. 

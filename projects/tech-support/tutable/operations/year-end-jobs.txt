@@ -1,21 +1,22 @@
-Increment student.grade on or around December 1 every year
+Increment student grade data (
+  Increment student.grade on or around December 1 every year, because they're enrolling now. 
 
-Prep > Grade 1
-Grade 1 > Grade 2 
-Grade 2 > Grade 3
-Grade 3 > Grade 4
-Grade 4 > Grade 5
-Grade 5 > Grade 6
-Grade 6 > Year 7
-Year 7 > Year 8
-Year 8 > Year 9
-Year 9 > Year 10
-Year 10 > Year 11
-Year 11 > Year 12
-Year 12 > Grade 13 ( Friendly string "Graduated")
+  Prep > Grade 1
+  Grade 1 > Grade 2 
+  Grade 2 > Grade 3
+  Grade 3 > Grade 4
+  Grade 4 > Grade 5
+  Grade 5 > Grade 6
+  Grade 6 > Year 7
+  Year 7 > Year 8
+  Year 8 > Year 9
+  Year 9 > Year 10
+  Year 10 > Year 11
+  Year 11 > Year 12
+  Year 12 > Grade 13 ( Friendly string "Graduated")
+)
 
-School class becomes optional in the database.
-Wipe it. 
-If missing, ask parents to update it when enrolling. 
-If student.school_class is missing, give the tutor student.grade. 
-Chess Ideas does not need to retain last year's student class information.  
+Clear stale student school_class data (
+  Make optional in the database.
+  Wipe it on or around December 20. 
+)
