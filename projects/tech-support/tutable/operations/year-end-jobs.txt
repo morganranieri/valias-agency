@@ -1,5 +1,19 @@
-Increment student grade data (
+Budget: $3.7k
+Approved: yes
+Reviewed: no
+
+Increment student.grade data (
+  Business objective: students going into grade 6 in 2027 can enrol into a grade 6 program. 
+  Assumptions: 
+    99% of students grades will increment
+    Some guardians will update grades manually
+
   Increment student.grade on or around December 1 every year, because they're enrolling now. 
+    Consequences: 
+      Any student who was manually incremented by their guardian will be incorrect
+      Any student who is not to be incremented will be incorrect 
+      Students will have an incorrect grade for a time. (entropy)
+    Assessment: Very minimal data corruption risk at this stage. 
 
   Prep > Grade 1
   Grade 1 > Grade 2 
@@ -13,10 +27,34 @@ Increment student grade data (
   Year 9 > Year 10
   Year 10 > Year 11
   Year 11 > Year 12
-  Year 12 > Grade 13 ( Friendly string "Graduated")
+  Year 12 > Year 12 
+
+  Propose new feature (
+    Idea: relax the validation around grades and program enrolment around December January 
+    Idea: schema change to be determined and maybe based on a given calendar year
+      View for new students: 
+        it's January, grade: (what grade is your student in?) true
+        it's February, grade: (what grade is your student in?) true
+        it's November, grade: (what grade is your student in?) true
+        it's December, grade next year: (what grade will your student be in next year?) true
+      View for editing students:
+        it's January, 2026 grade: true
+        it's November, 2026 grade: true
+        it's December, 2027 grade: true
+  )
 )
 
-Clear stale student school_class data (
-  Make optional in the database.
-  Wipe it on or around December 20. 
+Clean student.school_class data (
+  Business objective: students can be identified, preferrably by their school_class, but at least by their grade.
+
+  Make school_class optional in the database.
+  Make it optional on the new student form during December and January
+    View: for creating/editing students: 
+      it's January, school_class: optional
+      it's February, school_class: required
+      it's November, school_class: required
+      it's December, school_class: optional
+  Clear it on or around December 20. (or if a clicky button, admin can do it on the 1st of Jan)
+  For Tutor and School Officer views, if school_class is nil, provide student.grade 
+  During February through November, if school_class is nil, prompt parent to provide the information before enrolment. 
 )

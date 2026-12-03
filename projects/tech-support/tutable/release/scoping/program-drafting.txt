@@ -1,5 +1,5 @@
 Budget: $3.7k
-Approved: yes (wait)
+Approved: no
 Reviewed: no 
 
 As an admin, I want to:

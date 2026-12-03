@@ -1,0 +1,1 @@
+mailersend requested we upgrade DKIM records for CI domain (followed advice, awaiting email confirmation from mailersend, they're sending reminders as if nothing has been updated)

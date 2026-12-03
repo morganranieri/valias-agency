@@ -1,28 +1,22 @@
-Chess (
-  Tidy notes from up Jan release work order
-  Suss the vibe for 2027
-  Opportunities for improvements (https://docs.google.com/spreadsheets/d/10HvERABGrj329rTFfYANyVYWvIKQmXuHr0d4YLNpO88/edit?gid=0#gid=0)
+Operations (
+  year-end-jobs
 )
 
-Operations (
-  scope/year-end-jobs
+Chess (
+  Suss the vibe for 2027
+  Opportunities for improvements (https://docs.google.com/spreadsheets/d/10HvERABGrj329rTFfYANyVYWvIKQmXuHr0d4YLNpO88/edit?gid=0#gid=0)
+  Next business goal: Program mastering
+  Issue: Haileybury
 )
 
 Maintenance & Support ( 
-  reorg support / strategy / process / 
-  sources (
-    GitHub
-    tutable/bugs/to-fix: check
-    whatever this list is (
-      styling-framework
-      refactoring-reports-controller
-      refactoring-payments-code
-      refactor-move-autocomplete-controller
-      keep-dashboard-clean
-    )
-    more things tagged as support within Jan release work order
+  Inbox (
+    As an admin, I want to see the local timezone in the registration report. 
+    As a guardian, I want to see "cancel" instead of "reset" next to a pending enrolment.  
   )
-  resolve issues
+  GitHub (35)
+  tutable/bugs/to-fix: check (2)
+  Maintenance (6)
 )
 
 Testing (
@@ -45,21 +39,30 @@ Testing (
 )
 
 Releases (
-  stand-by-for-production-issues(
-    tutor-roll-november-upgrade
-  )
+  in-production()
   in-staging()
   in-development()
   scoping(
-    officer-index-upgrade
+    operations/year-end-jobs
+  )
+  next priority(
     program-drafting
   )
 )
 
+
+
 Ideas for future (
+  Update missing student information on enrolment (
+    Get 2027 school_class for existing students 
+    Show student.grade to tutors if school_class is not available
+    Chess Ideas does not need to retain last year's student class information. 
+  )
   Homepage (notes in client-development/work-orders/ci-homepage)
+  (plan) As an admin, I want to store additional information relating to a school campus. (-- noted)
   Feedback from the Tutor to the Parent 
   Put the officer program index filter on the admin program index page
+  Tutors can upload their own components of a compliance pack
 )
 
 Free-range feature plans (

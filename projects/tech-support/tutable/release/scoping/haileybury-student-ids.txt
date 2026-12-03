@@ -1,0 +1,8 @@
+Budget: $4.2k - .. 
+Approved: no 
+
+Scope (
+  Add (optional) school_student_id to the student record
+  For Haileybury students only, collect school_student_id when guardian adds/edits a student 
+  Reporting - include school_student_id in admin registration report 
+)
