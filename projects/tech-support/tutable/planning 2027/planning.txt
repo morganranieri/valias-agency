@@ -1,0 +1,25 @@
+Timeline: 2027 
+
+Research (
+  points
+  timetabling
+  tournaments
+)
+
+Roadmap (
+  00 ideas
+  01 tournaments
+  02 ongoing-enrolment
+  03 pending-payment-followups
+  04 email-marketing-best-practice
+  05 admin-email-groups
+  06 free-trials
+  07 program-date-validation
+  08 postgres-full-text-search-for-autocomplete
+  09 class-adjustments
+  10 program-class-location
+  11 tutor-compliance-tickets
+  12 school-bookings
+  13 followups
+)
+

@@ -1,21 +1,26 @@
+Inbox ()
+
 Operations (
   year-end-jobs
 )
 
-Chess (
-  Suss the vibe for 2027
-  Opportunities for improvements (https://docs.google.com/spreadsheets/d/10HvERABGrj329rTFfYANyVYWvIKQmXuHr0d4YLNpO88/edit?gid=0#gid=0)
-  Next business goal: Program mastering
-  Issue: Haileybury
+Development (
+  Business goal: Plan for 2027
 )
 
-Maintenance & Support ( 
+Chess (
+  Opportunities for improvements (https://docs.google.com/spreadsheets/d/10HvERABGrj329rTFfYANyVYWvIKQmXuHr0d4YLNpO88/edit?gid=0#gid=0)
+  Next business goal: Program mastering
+)
+
+Maintenance ( 
   Inbox (
     As an admin, I want to see the local timezone in the registration report. 
     As a guardian, I want to see "cancel" instead of "reset" next to a pending enrolment.  
+    Chess Issue: Haileybury IDs
   )
   GitHub (35)
-  tutable/bugs/to-fix: check (2)
+  /bugs/to-fix: check (2)
   Maintenance (6)
 )
 
@@ -39,51 +44,13 @@ Testing (
 )
 
 Releases (
-  in-production()
-  in-staging()
-  in-development()
-  scoping(
+  in-development(
     operations/year-end-jobs
   )
-  next priority(
+  in-production()
+  in-staging()
+  scoped()
+  scoping-backlog(
     program-drafting
-  )
-)
-
-
-
-Ideas for future (
-  Update missing student information on enrolment (
-    Get 2027 school_class for existing students 
-    Show student.grade to tutors if school_class is not available
-    Chess Ideas does not need to retain last year's student class information. 
-  )
-  Homepage (notes in client-development/work-orders/ci-homepage)
-  (plan) As an admin, I want to store additional information relating to a school campus. (-- noted)
-  Feedback from the Tutor to the Parent 
-  Put the officer program index filter on the admin program index page
-  Tutors can upload their own components of a compliance pack
-)
-
-Free-range feature plans (
-  01 tournaments
-  02 ongoing-enrolment
-  03 pending-payment-followups
-  04 email-marketing-best-practice (probably not gonna get paid for this)
-  05 admin-email-groups
-  06 free-trials
-  07 program-date-validation
-  08 postgres-full-text-search-for-autocomplete
-  09 class-adjustments
-  10 program-class-location
-  11 tutor-compliance-tickets
-  12 school-bookings
-  13 followups
-  research (
-    tournaments
-    timetabling
-    client questions ()
-    free-trials (keep a spreadsheet)
-    points 
   )
 )

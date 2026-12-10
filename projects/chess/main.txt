@@ -27,6 +27,10 @@ Monitor (
   phone
 )
 
+Google Drive (
+  info.chessideas@gmail.com - Chrome
+)
+
 Insurance (
   Public Liability Chubb SBP2292068, exp: 2027-10-31
 )
@@ -42,4 +46,11 @@ Billing (
 
 Cash audits (
   Monitor the variance between Tutable and Bank inflows.  Adjustments will exist due stripe initiated refunds. 
+)
+
+Points (
+  win a game - 1
+  draw a game - 1/2
+  lose a game - 0
+  Accumulate accross the whole year 
 )

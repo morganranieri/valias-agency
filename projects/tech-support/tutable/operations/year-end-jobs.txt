@@ -35,13 +35,14 @@ Increment student.grade data (
       View for new students: 
         it's January, grade: (what grade is your student in?) true
         it's February, grade: (what grade is your student in?) true
-        it's November, grade: (what grade is your student in?) true
-        it's December, grade next year: (what grade will your student be in next year?) true
+        it's November, grade in 2026: (what grade is your student in?) true
+        it's December, grade in 2027: (what grade will your student be in next year?) true
       View for editing students:
         it's January, 2026 grade: true
         it's November, 2026 grade: true
         it's December, 2027 grade: true
   )
+  Program enrolment validation allows for next year enrolment 
 )
 
 Clean student.school_class data (
@@ -54,7 +55,14 @@ Clean student.school_class data (
       it's February, school_class: required
       it's November, school_class: required
       it's December, school_class: optional
-  Clear it on or around December 20. (or if a clicky button, admin can do it on the 1st of Jan)
+  Clear it with a button, admin can do it on the 1st of Jan. 
+  No backup (button does not get pressed automatically)
+  For Tutor and School Officer views, show the school_class that's relative to the program 
   For Tutor and School Officer views, if school_class is nil, provide student.grade 
   During February through November, if school_class is nil, prompt parent to provide the information before enrolment. 
+)
+
+Notes (
+  One button for the admin (with "please wait while we do this..." message) 
+  Some kind of confirmation that it's done (with a poll)
 )
