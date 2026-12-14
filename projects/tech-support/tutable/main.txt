@@ -1,11 +1,23 @@
-Inbox ()
+Releases (
+  in-development(
+    year-end-jobs
+  )
+  in-production()
+  in-staging()
+  scoped()
+  scoping-backlog()
+)
+
+Inbox (roadmap/planning)
 
 Operations (
-  year-end-jobs
+  year-end-jobs/increment-grades
+  year-end-jobs/clean-class
+
 )
 
 Development (
-  Business goal: Plan for 2027
+  Planning 2027
 )
 
 Chess (
@@ -17,7 +29,10 @@ Maintenance (
   Inbox (
     As an admin, I want to see the local timezone in the registration report. 
     As a guardian, I want to see "cancel" instead of "reset" next to a pending enrolment.  
-    Chess Issue: Haileybury IDs
+    As a guardian, I want multi-day tournaments to show start and end day of the week on enrolment pages
+    As an admin, I want the program index to filter like the officer program index
+    As an admin, I want the guardian search to load and work consistently like the program index search
+    As an amin, when adding/editing a program, start and end grade should be labelled start and end "grade/year".
   )
   GitHub (35)
   /bugs/to-fix: check (2)
@@ -40,17 +55,5 @@ Testing (
       Decide on front end coverage
       Work together to setup seeds for clean test data
     )
-  )
-)
-
-Releases (
-  in-development(
-    operations/year-end-jobs
-  )
-  in-production()
-  in-staging()
-  scoped()
-  scoping-backlog(
-    program-drafting
   )
 )

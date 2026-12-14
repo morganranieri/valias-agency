@@ -1,0 +1,10 @@
+Budget: 
+Approved: 
+
+Scope (
+  Awards and certificates (
+    Upload a base certificate design
+    Batch produce certificates for printing
+    Workflow for confirmation of trophy recipients
+  )
+)

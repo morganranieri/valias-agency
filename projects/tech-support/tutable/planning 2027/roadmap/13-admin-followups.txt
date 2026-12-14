@@ -4,3 +4,7 @@ Admin gets unknown student followup (
     A B, 1, 1c, 1
     C D, 2, 2d, 1
   )
+
+Admin can view a list of enrolments which are pending payment (
+  to help guardians who may be stuck in the checkout
+)

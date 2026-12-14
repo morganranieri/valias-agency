@@ -1,0 +1,8 @@
+Budget: 
+Approved: 
+
+Scope (
+  As a parent, if there are weeks chess is not running, that information is not displayed to me online. 
+  As a parent, if there are weeks chess is not running, that information is not displayed to me on the flyer 
+  ..
+)

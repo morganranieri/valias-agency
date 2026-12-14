@@ -3,6 +3,8 @@ Due:
 Approved: no
 
 Scope (
+  Tutors can upload their own components of a compliance pack
+
   WWCC with expiry
   Police (discrationary)
   First aid + CPR (discrationary)

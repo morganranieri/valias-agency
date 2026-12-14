@@ -1,0 +1,6 @@
+Budget: 
+Approved: 
+
+Scope (
+  As an admin, I want to store additional info about schools and campus
+)

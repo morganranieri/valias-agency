@@ -1,25 +1,43 @@
-Timeline: 2027 
+Timeline: H1 2027 
+Budgets and commitments: 
+
 
 Research (
+  swiss perfect
   points
   timetabling
   tournaments
 )
 
-Roadmap (
-  00 ideas
+../../release/scoped
+
+Unscoped Roadmap (
+  ../../release/scoping-backlog
+    admin-index-upgrade
+    program-drafting
+    program-mastering
+    prompt-tutor-to-save-roll
+
+  00.0 public-website (notes in client-development/work-orders/ci-homepage)
+  00.1 program-mastering
+  00.2 program-publishing-workflow
+  00.3 dates (enables adjustments, attendance)
+  00.4 school-campus-contacts-and-other-info (--noted)
+  00.5 guardian-dashboard-upgrade
+  00.6 student-index
+
   01 tournaments
   02 ongoing-enrolment
-  03 pending-payment-followups
-  04 email-marketing-best-practice
-  05 admin-email-groups
+  03 awards
+  04 operations-email-marketing-best-practice
+  05 group-emails
   06 free-trials
-  07 program-date-validation
+  07 tutor-feedback
   08 postgres-full-text-search-for-autocomplete
   09 class-adjustments
-  10 program-class-location
-  11 tutor-compliance-tickets
+  10 program-group-location
+  11 tutor-compliance-components
   12 school-bookings
-  13 followups
+  13 admin-followups
 )
 

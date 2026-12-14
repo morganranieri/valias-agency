@@ -1,6 +1,6 @@
 Budget: $3.7k
 Approved: yes
-Reviewed: no
+Reviewed: yes
 
 Increment student.grade data (
   Business objective: students going into grade 6 in 2027 can enrol into a grade 6 program. 
@@ -27,7 +27,7 @@ Increment student.grade data (
   Year 9 > Year 10
   Year 10 > Year 11
   Year 11 > Year 12
-  Year 12 > Year 12 
+  Year 12 > Year 13 Graduated
 
   Propose new feature (
     Idea: relax the validation around grades and program enrolment around December January 

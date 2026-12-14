@@ -1,0 +1,6 @@
+Budget: 
+Approved: 
+
+Scope (
+  As a guardian, I want to easily see the terms details when I return
+)
