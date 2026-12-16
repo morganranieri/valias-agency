@@ -1,0 +1,25 @@
+Feature: Tutor adds a new attendee admidst student upgrades (out of scope)
+
+  Background:
+    Given I am logged in as a tutor
+    And I am in a current year program session
+    And there is a student called Tim who is in year 9 in 2026
+    And Tim has been bumped to year 10 in 2027
+    And I click "Add student to group_name"
+
+  Scenario: See a list of unenrolled students who are eligible
+    Then I should see students eligible in the current year
+    And I should not see students who are eligible next year
+
+  Scenario: Add an attendee who has a grade set for next year
+    Given a student who is eligible in the current year
+    And is not eligible next year
+    Then I should be able to add them to the group
+
+  Scenario: See relevant school_class for a given student
+    Given the school_class exists for the current year
+    Then I should see the current year school_class (or at least the grade)
+
+  Scenario: See relevant grade if school_class is unavailable for a given student
+    Given the school_class does not exist for the current year
+    Then I should see the current year grade

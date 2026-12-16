@@ -1,0 +1,29 @@
+Feature: New student signup
+
+  Background:
+    Given I am logged in as a guardian
+    And I am on the new student signup page
+
+x  Scenario: December signup for a new student
+x    Given it is December 2026
+x    Then I should see "2027 grade"
+x    And I should see "2027 class"
+x    And the "2027 class" should be optional
+
+x  Scenario: January signup for a new student
+x    Given it is January 2027
+x    And I should see "2027 grade"
+x    And I should see "2027 class"
+x    And "2027 class" should be optional
+
+x  Scenario: February signup for a new student
+x    Given it is February 2027
+x    Then I should see "2027 grade"
+x    And I should see "2027 class"
+x    And "2027 class" should not be optional
+
+x  Scenario: November signup for a new student
+x    Given it is November 2027
+x    Then I should see "2027 grade"
+x    And I should see "2027 class"
+x    And "2027 class" should not be optional

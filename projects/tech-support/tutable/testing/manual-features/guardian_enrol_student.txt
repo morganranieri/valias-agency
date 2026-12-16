@@ -1,0 +1,16 @@
+Feature: Guardian page for enrolling a student
+
+  Background:
+    Given I am logged in as a guardian
+    And I have a student called Tim
+    And Tim is in grade 5 in 2026
+
+x  Scendario: December enrolment in next year program
+x    Given Tim is in grade 6 in 2027
+x    Then I should be able to enrol them into a program exclusively for grade 6 students in 2027
+
+x  Scenario: Collecting a missing school_class for a student between February and November
+x    Given it is February 2027
+x    And Tim does not have a school_class for 2027
+x    And I click on a program's enrol action
+x    Then I should be prompted to provide their school_class

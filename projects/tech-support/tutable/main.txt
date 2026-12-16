@@ -1,7 +1,5 @@
 Releases (
-  in-development(
-    year-end-jobs
-  )
+  in-development()
   in-production()
   in-staging()
   scoped()
@@ -10,11 +8,7 @@ Releases (
 
 Inbox (roadmap/planning)
 
-Operations (
-  year-end-jobs/increment-grades
-  year-end-jobs/clean-class
-
-)
+Operations ()
 
 Development (
   Planning 2027

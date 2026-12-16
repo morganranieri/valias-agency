@@ -1,0 +1,13 @@
+Feature: Admin page for doing end of year jobs
+
+  Background:
+    I am logged in as an admin
+    And on the admin eoy page
+
+  Scenario: End of year student data clean
+x    Given it is December or January
+x    When I click the "upgrade students" button
+x    And I confirm the button click
+    Then I should see a "please wait while we upgrade your students"
+    And every 5 seconds the page should check whether the job has been done
+    And when the job is done I should see "your students have been upgraded for 2027"

@@ -1,0 +1,14 @@
+Feature: Officer page to view program details
+
+  Background:
+    Given I am logged in as a school officer
+    And I am looking at a current year program
+    And there are students enrolled
+
+x  Scenario: See relevant school_class details for a given student
+x    Given the school_class exists for the current year
+x    Then I should see the current year school_class
+
+  Scenario: See relevant grade details if school_class is unavailable for a given student
+    Given the school_class does not exist for the current year
+    Then I should see the current year grade

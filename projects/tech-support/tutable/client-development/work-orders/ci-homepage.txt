@@ -1,6 +1,5 @@
-Status: pending 
 Budget: $10k 
-Approved: no 
+Approved: yes 
 Workable: no
 
 Brief (
@@ -11,9 +10,8 @@ Brief (
 )
 
 Hosting situation (
-  In order to properly support the Wordpress site, we'd need access to the server that Darren is hosting on, which is not Peter's one.  Would require a smooth handover from Darren to us. 
-  Can Darren give us Siteground server access? Awaiting. 
-  Otherwise, can rebuild site for reasonable fee. (Investigate a content managed approach)
+  Investigating Siteground. 
+  Modify or rebuild. 
 )
 
 Sitemap:
@@ -35,4 +33,21 @@ Sitemap:
   School Login
   FAQ
 
-Design: Michael? 
+Design:
+Copy:
+Routing (
+  Files for our site live in a subfolder, e.g. newsite
+  If someone requests /faq , and /newsite/faq exists, then silently rewrite the URL to use that page
+  If /newsite/faq doesn’t exist, fall back to requesting /faq from Wordpress
+)
+Questions (
+  Multiple logins?
+  What needs to be editable?
+  Missing pages? ( 
+    About us
+    Shop
+    Contact
+    Group classes
+    Private coaching
+  )
+)

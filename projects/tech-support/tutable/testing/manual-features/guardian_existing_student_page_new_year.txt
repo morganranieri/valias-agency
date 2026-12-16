@@ -1,0 +1,38 @@
+Feature: Editing an existing student
+
+  Background:
+    Given I am logged in as a guardian
+    And I am editing an existing student's details
+
+x  Scenario: December edit for an existing student
+x    Given it is December 2026
+x    And the student year is 2026
+x    Then I should see "2026 grade"
+x    And I should see "2026 class"
+x    And "2026 class" should not be optional
+
+x  Scenario: December edit for an existing student
+x    Given it is December 2026
+x    And the student year is 2027
+x    Then I should see "2027 grade"
+x    And I should see "2027 class"
+x    And "2027 class" should be optional
+
+x  Scenario: January edit for an existing student
+x    Given it is January 2027
+x    And the student year is 2027
+x    Then I should see "2027 grade"
+x    And I should see "2027 class"
+x    And "2027 class" should be optional
+
+x  Scenario: February edit for an existing student
+x    Given it is February 2027
+x    Then I should see "2027 grade"
+x    And I should see "2027 class"
+x    And "2027 class" should not be optional
+
+x  Scenario: November edit for an existing student
+x    Given it is November 2027
+x    Then I should see "2027 grade"
+x    And I should see "2027 class"
+x    And "2027 class" should not be optional

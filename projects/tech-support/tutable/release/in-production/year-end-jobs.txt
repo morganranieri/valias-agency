@@ -1,0 +1,44 @@
+Budget: $3.7k
+Approved: yes
+Reviewed: yes
+
+Increment student.grade data (
+  Increment student.grade on or around December 1 every year
+
+  Idea: relax the validation around grades and program enroment around December January 
+  Idea: schema change to be determined and maybe based on a given calendar year
+  
+  View for new students: 
+    it's January, 2026 grade:
+    it's February, 2026 grade:
+    it's November, 2026 grade:
+    it's December, 2027 grade:
+  View for editing students:
+    it's January, 2026 grade: 
+    it's November, 2026 grade:
+    it's December, 2027 grade:
+)
+
+Program enrolment validation allows for next year enrolment 
+
+Clean student.school_class data (
+  Business objective: students can be identified, preferrably by their school_class, but at least by their grade.
+
+  Make school_class optional in the database.
+  Make it optional on the new student form during December and January
+    View: for creating/editing students: 
+      it's January, school_class: optional
+      it's February, school_class: required
+      it's November, school_class: required
+      it's December, school_class: optional
+  Clear it with a button, admin can do it on the 1st of Jan. 
+  No backup (button does not get pressed automatically)
+  For Tutor and School Officer views, show the school_class that's relative to the program 
+  For Tutor and School Officer views, if school_class is nil, provide student.grade 
+  During February through November, if school_class is nil, prompt parent to provide the information before enrolment. 
+)
+
+Notes (
+  One button for the admin (with "please wait while we do this..." message) 
+  Some kind of confirmation that it's done (with a poll)
+)

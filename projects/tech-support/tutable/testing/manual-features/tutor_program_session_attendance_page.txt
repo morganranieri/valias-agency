@@ -1,0 +1,14 @@
+Feature: Tutor marks the roll
+
+  Background:
+    Given I am logged in as a tutor
+    And I am in a current year program session
+    And there are students enrolled
+
+x  Scenario: See relevant school_class for a given student
+x    Given the school_class exists for the current year
+x    Then I should see the current year school_class
+
+  Scenario: See relevant grade if school_class is unavailable for a given student
+    Given the school_class does not exist for the current year
+    Then I should see the current year grade
