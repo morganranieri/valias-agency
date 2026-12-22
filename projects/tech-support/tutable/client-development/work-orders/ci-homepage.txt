@@ -10,8 +10,9 @@ Brief (
 )
 
 Hosting situation (
-  Investigating Siteground. 
-  Modify or rebuild. 
+  Setup new staging. 
+  Build new pages.  
+  Fallback to wordpress pages.
 )
 
 Sitemap:

@@ -8,7 +8,9 @@ Releases (
 
 Inbox (roadmap/planning)
 
-Operations ()
+Operations (
+  refine the process for documenting support and maintenance requests (outcome: confident to put issues in Github)  
+)
 
 Development (
   Planning 2027
